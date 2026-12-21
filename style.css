@@ -1,0 +1,139 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+section {
+    background-color: rgb(144, 236, 215);
+    width: 200px;
+    height: 200px;
+}
+.베란다 {
+    padding: 0px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 18vw;
+    height: 100vh;
+}
+.베란다통창문1 {
+    margin: 0px;
+    position: absolute;
+    top: 0px;
+    left: 18.5vw;
+    width: 1vw;
+    height: 33vh;
+}
+.베란다통창문2 {
+    margin: 0px;
+    position: absolute;
+    top: 255px;
+    left: 18.5vw;
+    width: 1vw;
+    height: 33vh;
+}
+.베란다통창문3 {
+    margin: 0px;
+    position: absolute;
+    top: 510px;
+    left: 18.5vw;
+    width: 1vw;
+    height: 34vh;
+}
+.침대1 {
+    margin: 0px;
+    position: absolute;
+    top: 0px;
+    left: 21vw;
+    width: 15vw;
+    height: 60vh;
+}
+.침대탁상 {
+    margin: 0px;
+    position: absolute;
+    top: 0px;
+    left: 36.5vw;
+    width: 11vw;
+    height: 30vh;
+}
+.고양이용계단 {
+    margin: 0px;
+    position: absolute;
+    top: 235px;
+    left: 36.5vw;
+    width: 11vw;
+    height: 10vh;
+}
+.침대2 {
+    margin: 0px;
+    position: absolute;
+    top: 0px;
+    left: 48vw;
+    width: 15vw;
+    height: 60vh;
+}
+.책장1 {
+    margin: 0px;
+    position: absolute;
+    bottom: 0px;
+    left: 21vw;
+    width: 5vw;
+    height: 17vh;
+}
+.책상1 {
+    margin: 0px;
+    position: absolute;
+    bottom: 0px;
+    left: 26.1vw;
+    width: 17vw;
+    height: 10vh;
+}
+.책상2 {
+    margin: 0px;
+    position: absolute;
+    bottom: 0px;
+    left: 43.3vw;
+    width: 17vw;
+    height: 10vh;
+}
+.책장2 {
+    margin: 0px;
+    position: absolute;
+    bottom: 0px;
+    left: 60.4vw;
+    width: 5vw;
+    height: 17vh;
+}
+.화장실 {
+    margin: 0px;
+    position: absolute;
+    top: 0px;
+    right: 0vw;
+    width: 25vw;
+    height: 60vh;
+}
+.옷장1 {
+    margin: 0px;
+    position: absolute;
+    bottom: 230px;
+    right: 12.7vw;
+    width: 12.3vw;
+    height: 10vh;
+}
+.옷장2 {
+    margin: 0px;
+    position: absolute;
+    bottom: 230px;
+    right: 0vw;
+    width: 12.3vw;
+    height: 10vh;
+}
+.문 {
+    margin: 0px;
+    position: absolute;
+    bottom: 0px;
+    right: 7vw;
+    width: 10vw;
+    height: 1vh;
+}
